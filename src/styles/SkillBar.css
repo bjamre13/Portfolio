@@ -1,0 +1,24 @@
+/* SkillBar.css */
+.skill-row {
+  display: flex;
+  flex-direction: column;
+}
+
+.skill-name {
+  font-weight: 600;
+  margin-bottom: 0.4rem;
+}
+
+.skill-bar {
+  background: rgba(255, 255, 255, 0.03);
+  height: 12px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.skill-fill {
+  height: 100%;
+  border-radius: 8px;
+  background: linear-gradient(90deg, var(--accent), #2dd4bf);
+  transition: width 0.8s;
+}
